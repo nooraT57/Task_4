@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="em">
+    <head>
+        <meta charset="UTF-8">
+        <meta http-equiv="X-UA-Compatible" content="IE=edge">
+        <meta name="viewport" content="width=device, initial-scale=1.0">
+        <title>User Management</title>
+        <link rel="stylesheet" href="crud.css">
+    </head>
+    <body onload="readAll()">
+        
+        <div class="container">
+            
+                <div class="form_container">
+                    <h1 class="heading">User Management</h1>
+                    <div class="form">
+                    <form class="create_form">
+                        <label for="name">Name:</label><br>
+                        <input type="text" class="name" name="name"/><br>
+
+                        <label for="email">Email:</label><br>
+                        <input type="text" class="email" name="email"/><br>
+
+                        <label for="phonenumber">Phone Number:</label><br>
+                        <input type="tel" class="phonenumber" name="phonenumber"/><br>
+
+                        <label for="age">Age:</label><br>
+                        <input type="number" class="age" name="age"/><br>
+                        <button class="button" type="button" onclick="add()">Add</button>
+                    </form>
+                    <form class="update_form">
+                        <input type="text" hidden class="id" />
+                        <label for="uname">Name:</label><br>
+                        <input type="text" class="uname" name="uname"/><br>
+
+                        <label for="uemail">Email:</label><br>
+                        <input type="text" class="uemail" name="uemail"/><br>
+
+                        <label for="uphonenumber">Phone Number:</label><br>
+                        <input type="tel" class="uphonenumber" name="uphonenumber"/><br>
+                        
+                        <label for="uage">Age:</label><br>
+                        <input type="number" class="uage" name="uage"/><br>
+                        <button class="button" type="button" onclick="update()">Update</button>
+                    </form>
+                    </div>
+                    
+                    <!-- <div class="add_div">
+                        <button class="button"onclick="create()">Create</button>
+                    </div> -->
+                    
+                
+                    <table class="table">
+                        <thead class="table_head">
+                            <th>S.No</th>
+                            <th>Name</th>
+                            <th>Email</th>
+                            <th>Phone</th>
+                            <th>Age</th>
+                            <th>Actions</th>
+                        </thead>
+                        <tbody class="data_table">
+
+
+                        </tbody>
+                    </table>
+                </div>
+        </div>
+        <script src="./crud.js"></script>
+    </body>
+</html>

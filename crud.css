@@ -1,0 +1,105 @@
+
+.container{
+    margin: 0;
+    background: #f4f7fa;
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    padding: 30px;
+}
+
+.heading{
+    text-align: center;
+}
+
+.form_container{
+    width: 100%;
+    max-width: 800px;
+}
+
+.form {
+    background: #fff;
+    padding: 20px;
+    margin-bottom: 25px;
+    border-radius: 12px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+.create_form{
+
+}
+.name{
+
+}
+.email{
+
+}
+.phonenumber{
+
+}
+.age{
+
+}
+.button{
+    display: inline-block;
+    background: #0077ff;
+    color: #fff;
+    padding: 10px 18px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    font-weight: bold;
+
+
+}
+.update_form{}
+.uname{}
+.uemail{}
+.uphonenumber{}
+.uage{}
+.add_div{}
+
+.table{
+    width: 100%;
+    border-collapse: collapse;
+    background: #fff;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+.table_head{
+    background: #0077ff;
+    color: #fff;
+
+}
+.data_table{
+    display: table-row-group;
+    vertical-align: middle;
+    unicode-bidi: isolate;
+    border-color: inherit;
+}
+
+.edit{
+    background: #ff9800;
+    color: #fff;
+    margin-right: 5px;
+    padding: 6px 12px;
+    font-size: 14px;
+    border-radius: 6px;
+    border: none;
+    cursor: pointer;
+}
+.delete{
+    background: #f44336;
+    color: #fff;
+    margin-right: 5px;
+    padding: 6px 12px;
+    font-size: 14px;
+    border-radius: 6px;
+    border: none;
+    cursor: pointer;
+}
+
+.update_form {
+    display: none;
+}
